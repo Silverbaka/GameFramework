@@ -6,7 +6,6 @@
 
 ### 使用说明 
 ![](https://img-blog.csdnimg.cn/1ce72256db7d4726883fb6ed9ba2cac4.png)  
-![](https://img-blog.csdnimg.cn/660600feb2314090982c82b4f7226beb.gif)  
 ![](https://img-blog.csdnimg.cn/5356f0bb9c1d40ff8685c804c64a4075.png)  
 
 
